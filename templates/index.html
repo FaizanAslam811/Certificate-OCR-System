@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Certificate OCR System</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📄 Certificate OCR System</h1>
+
+<form action="/upload"
+method="POST"
+enctype="multipart/form-data">
+
+<div class="upload-box">
+
+<h2>Upload Certificate</h2>
+
+<p>Select JPG, PNG or PDF</p>
+
+<input
+type="file"
+name="file"
+required>
+
+</div>
+
+<button type="submit">
+
+🚀 Extract Text
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

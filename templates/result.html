@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>OCR Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✅ OCR Result</h1>
+
+<textarea readonly>
+
+{{ text }}
+
+</textarea>
+
+<br><br>
+
+<a href="/">
+
+<button type="button">
+
+⬅ Upload Another File
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>
